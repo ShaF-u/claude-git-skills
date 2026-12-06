@@ -1,6 +1,6 @@
 ---
 name: git-branches
-description: "Show all local/remote branches with tracking state, plus status, stashes and worktrees."
+description: "ローカル・リモートのブランチ一覧と追跡状態、stash、worktree を表示する"
 disable-model-invocation: true
 argument-hint: "[--offline]"
 ---

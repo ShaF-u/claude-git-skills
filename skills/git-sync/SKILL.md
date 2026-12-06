@@ -1,6 +1,6 @@
 ---
 name: git-sync
-description: "Check whether the current branch is up to date with its upstream, then fast-forward it (--check: check only)."
+description: "現在のブランチが上流と比べて最新か確認し、遅れていれば fast-forward で取り込む（--check で確認のみ）"
 disable-model-invocation: true
 ---
 

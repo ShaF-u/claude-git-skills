@@ -1,6 +1,6 @@
 ---
 name: git-commit
-description: "Commit all changes and push, syncing project docs first."
+description: "ドキュメントを同期してから全変更をコミットし、プッシュする"
 disable-model-invocation: true
 argument-hint: "[message hint] [--no-push]"
 ---

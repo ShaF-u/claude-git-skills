@@ -1,6 +1,6 @@
 ---
 name: git-branch
-description: "Show branches and switch to one (or create a new one from the default branch)."
+description: "ブランチを表示して切り替える（-c で既定ブランチの最新から新規作成）"
 disable-model-invocation: true
 argument-hint: "[<branch>] [-c <new-branch>]"
 ---
