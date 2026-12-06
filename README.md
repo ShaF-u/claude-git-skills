@@ -5,10 +5,11 @@ Git 操作用の Claude Code スキル。手動起動専用（`disable-model-inv
 | コマンド | 内容 |
 |---|---|
 | `/git-commit [ヒント] [--no-push]` | ドキュメントを同期してから全変更をコミットし、プッシュ |
+| `/git-branch [<ブランチ>] [-c <新ブランチ>]` | ブランチを表示して切り替え（引数なしなら一覧から選ぶ。`-c` で既定ブランチの最新から新規作成） |
 | `/git-branches [--offline]` | ローカル・リモートのブランチ一覧と追跡状態、stash、worktree |
 | `/git-sync` | 上流から fetch して fast-forward（サブモジュールも更新） |
 
-ブランチの作成・切替・force push はしない。
+ブランチの作成・切替は `/git-branch` だけが行う。削除・force push・stash はどのコマンドもしない。
 
 ## インストール
 
